@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1795598640 source:/home/bmscecse/Documents/kgowthamreddyPK/keywordbook/main.c
+	<stdio.h>
+	<string.h>
+

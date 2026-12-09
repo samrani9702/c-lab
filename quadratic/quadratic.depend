@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1793785193 source:/home/bmscecse/Documents/kgowthamreddyPK/quadratic/main.c
+	<stdio.h>
+	<math.h>
+
